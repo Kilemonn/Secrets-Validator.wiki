@@ -31,7 +31,7 @@ The application can be run using the following command (using -f to specify the 
 # Credential Provider
 
 A `credential provider` is a service or place that can provide credentials to the application for it to validate. Currently the following credential providers are supported:
-- **Env (Environment)**
+- **Env [[Env (Environment Credential Provider)|Environment-Credential-Provider]]**
 - **GCP (Google Cloud Platform - Secret Manager)**
 - **AWS (AWS - Secrets Manager)**
 - **Kubernetes - Access to the Kubernetes' Cluster Secrets**
