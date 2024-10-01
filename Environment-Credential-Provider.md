@@ -3,6 +3,8 @@ This is mainly used for testing, but in some scenarios, properties are stored in
 
 The `env` provider is special in the fact that it is a singleton and including multiple `env` providers will just force the application to re-validate all of your environment variables.
 
+# Example
+
 Defining the environment as a credential provider can be done as follows:
 
 ```yaml
