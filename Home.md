@@ -34,7 +34,7 @@ A `credential provider` is a service or place that can provide credentials to th
 - **[[Env (Environment Credential Provider)|Environment-Credential-Provider]]**
 - **[[GCP (Google Cloud Platform - Secret Manager)|GCP-Credential-Provider]]**
 - **[[AWS (AWS - Secrets Manager)|AWS-Credential-Provider]]**
-- **Kubernetes - Access to the Kubernetes' Cluster Secrets**
+- **[[Kubernetes - Access to the Kubernetes' Cluster Secrets|Kubernetes-Credential-Provider]]**
 
 Please refer to each individual page for each `credential provider` to understand how each needs to be configured.
 

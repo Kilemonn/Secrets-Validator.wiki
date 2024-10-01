@@ -1,4 +1,4 @@
-The `AWS` *(AWS Secrets Manager)* `credential provider` is used to access secrets stored within the AWS Secrets Manager cloud service.
+The `AWS` [AWS Secrets Manager](https://aws.amazon.com/secrets-manager/) `credential provider` is used to access secrets stored within the AWS Secrets Manager cloud service.
 
 # Configuration
 

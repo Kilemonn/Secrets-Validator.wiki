@@ -1,4 +1,4 @@
-The `GCP` *(Google Cloud Platform - Secret Manager)* `credential provider` is used to interact with the Google service and your secrets that reside within it.
+The `GCP` [(Google Cloud Platform - Secret Manager](https://cloud.google.com/security/products/secret-manager) `credential provider` is used to interact with the Google service and your secrets that reside within it.
 
 # Configuration
 
