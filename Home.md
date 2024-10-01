@@ -1,6 +1,6 @@
 # Application Overview
 
-The `Secrets-Constraints` is a commandline application which can be used to validate secret formats across different secret storage platforms/mechanisms.
+The `Secrets-Validator` is a commandline application which can be used to validate secret formats across different secret storage platforms/mechanisms.
 
 Allowing for reporting and understanding of the format of specific secerts and to better detect configuration related issues made during input/change time.
 
@@ -18,13 +18,13 @@ The file itself defines two objects, the `credential provider` and the `constrai
 
 Installation of the commandline tool can be done with the following command:
 
-> go install github.com/Kilemonn/Secrets-Constraints@latest
+> go install github.com/Kilemonn/Secrets-Validator@latest
 
 The application requires a `.yaml` configuration file that defines the credential providers along with the constraints that you want to perform on each credential.
 
 The application can be run using the following command (using -f to specify the file path):
 
-> Secrets-Constraints.exe -f path/to/file.yaml
+> Secrets-Validator.exe -f path/to/file.yaml
 
 **You can also pass in -d to enable debug to log all constraint and pattern matching output.**
 

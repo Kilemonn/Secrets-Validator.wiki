@@ -24,7 +24,7 @@ A definition of the `GCP` credential provider would look like this:
 ```yaml
 credential-providers:
     - GCP:
-        project-id: secrets-constraints-test
+        project-id: secrets-validator-test
         credential-file-path: C:\Users\<username>\AppData\Roaming\gcloud\application_default_credentials.json
 constraints:
     ...
