@@ -8,6 +8,8 @@ Defining the environment as a credential provider can be done as follows:
 ```yaml
 credential-providers:
     - Env:
+constraints:
+    ...
 ```
 
 **Please note the trailing ":" IS REQUIRED.**
