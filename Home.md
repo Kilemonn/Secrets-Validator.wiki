@@ -59,6 +59,7 @@ The available `conditions` that can be used are:
 - **HasSuffix(\<suffix-string\>)** - Check it has the supplied suffix.
 - **IsNumber** - Check value is numeric.
 - **IsBoolean** - Check value is a boolean.
+- **Matches(\<regex-pattern\>)** - Check that the value matches the provided regex.
 
 If the condition is successfully validated only the debug logging will indicate that is has passed, however a failed condition check will be logged mentioning the secret's **name** and the `constraints` **name**.
 
@@ -79,4 +80,7 @@ constraints:
     - all-properties-are-unqiue:
         pattern: ALL
         condition: Unique
+    - is-email: # Checks any property/secret that contains "email address" and matches the following regex
+        pattern: *.email-address*.
+        condition: Matches(.+@\..+)
 ```
